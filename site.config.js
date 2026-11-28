@@ -43,8 +43,8 @@ export default {
   // color : red,green,blue
   // handle: optional text with a copy button
   links: [
-    { id: "website", label: { fa: "وب‌سایت", en: "Website" }, url: "https://example.com", icon: "globe", color: "139,92,246", handle: "" },
-    { id: "email", label: { fa: "ایمیل", en: "Email" }, url: "mailto:hello@example.com", icon: "mail", color: "74,222,128", handle: "hello@example.com" }
+    { id: "website", label: { fa: "وب‌سایت", en: "Website" }, url: "https://sajjadmahroo.ir", icon: "globe", color: "139,92,246", handle: "" },
+    { id: "email", label: { fa: "ایمیل", en: "Email" }, url: "mailto:mahroosajjad@gmail.com", icon: "mail", color: "74,222,128", handle: "mahroosajjad@gmail.com" }
   ],
 
   // ── Donation card ──
@@ -60,14 +60,14 @@ export default {
 
   // ── Turn parts of the page on / off ──
   sections: {
-    videos: true, //        latest YouTube videos
+    videos: false, //        latest YouTube videos
     posts: true, //         latest Telegram channel posts
-    project: true, //       featured GitHub project
+    project: false, //       featured GitHub project
     tip: true, //           Linux tip of the day (edit the tips in public/tips.js)
     guestbook: true,
     map: true, //           visitors globe
     snake: true, //         snake game with a shared leaderboard
-    terminal: true,
+    terminal: false,
     achievements: true,
     visitorCard: true,
     qr: true
@@ -79,7 +79,7 @@ export default {
     // For fixed colours: { a1: [47, 139, 255], a2: [139, 92, 246] }  (red, green, blue)
     accent: null
   },
-  hubCountry: "DE", //     lines on the globe fly to this country (two-letter code)
+  hubCountry: "IR", //     lines on the globe fly to this country (two-letter code)
   hubLabel: "HQ",
   terminalUser: "guest", // shown as guest@pelak in the terminal
 
