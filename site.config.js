@@ -30,11 +30,11 @@ export default {
   // The four big tiles. "telegram", "YouTube"... are only samples: put your own, or "" to hide one.
   // Members / subscribers / stars are fetched automatically.
   social: {
-    telegram: "@sajmah", //      public channel username
-    youtube: "YouTube", //        channel handle
-    instagram: "instagram",
-    github: "github",
-    featuredRepo: "docs" //       one of your GitHub repositories to show as a card, "" to hide it
+    telegram: "KianPanahiFxInternational", //      public channel username
+    youtube: "KianPanahiFxInternational", //        channel handle
+    instagram: "",
+    github: "",
+    featuredRepo: "" //       one of your GitHub repositories to show as a card, "" to hide it
   },
 
   // ── Any other link you want ──
