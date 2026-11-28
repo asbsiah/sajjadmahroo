@@ -8,10 +8,10 @@
 // ─────────────────────────────────────────────────────────────────────────────
 export default {
   // ── Who you are ──
-  name: "SajjadMahroo", //           big title, browser tab, share preview
+  name: "سجاد ماهرو تحلیل گر و تریدر | SajjadMahroo Analyst and Trader", //           big title, browser tab, share preview
   shortName: "Pelak", //          name under the icon when installed on a phone
   tagline: {
-    fa: "اینجا همه‌ی معامله ها ، تحلیل ها و پروژه‌های من یک‌جا جمع شده",
+    fa: "اینجا همه‌ی ترید ها ، تحلیل ها و پروژه‌های من یک‌جا جمع شده",
     en: "All my trades, analyses, and projects are gathered here in one place."
   },
   description: {
@@ -30,7 +30,7 @@ export default {
   // The four big tiles. "telegram", "YouTube"... are only samples: put your own, or "" to hide one.
   // Members / subscribers / stars are fetched automatically.
   social: {
-    telegram: "telegram", //      public channel username
+    telegram: "@sajmah", //      public channel username
     youtube: "YouTube", //        channel handle
     instagram: "instagram",
     github: "github",
