@@ -8,8 +8,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 export default {
   // ── Who you are ──
-  name: "سجاد ماهرو تحلیل گر و تریدر | SajjadMahroo Analyst and Trader", //           big title, browser tab, share preview
-  shortName: "Pelak", //          name under the icon when installed on a phone
+  name: "SajjadMahroo Analyst and Trader", //           big title, browser tab, share preview
+  shortName: "SajjadMahroo سجاد ماهرو", //          name under the icon when installed on a phone
   tagline: {
     fa: "اینجا همه‌ی ترید ها ، تحلیل ها و پروژه‌های من یک‌جا جمع شده",
     en: "All my trades, analyses, and projects are gathered here in one place."
