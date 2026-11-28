@@ -8,18 +8,18 @@
 // ─────────────────────────────────────────────────────────────────────────────
 export default {
   // ── Who you are ──
-  name: "PELAK", //           big title, browser tab, share preview
+  name: "SajjadMahroo", //           big title, browser tab, share preview
   shortName: "Pelak", //          name under the icon when installed on a phone
   tagline: {
-    fa: "اینجا همه‌ی لینک‌ها، ویدیوها و پروژه‌های من یک‌جا جمع شده",
-    en: "All my links, videos and projects in one place"
+    fa: "اینجا همه‌ی معامله ها ، تحلیل ها و پروژه‌های من یک‌جا جمع شده",
+    en: "All my trades, analyses, and projects are gathered here in one place."
   },
   description: {
-    fa: "لینک‌ها، ویدیوها و پروژه‌های من",
-    en: "My links, videos and projects"
+    fa: "معامله ها ، تحلیل ها و پروژه‌های من",
+    en: "My trades, analyses and projects"
   },
   signature: "built with love and caffeine", // small line at the bottom of the side bar
-  cardSubtitle: "LINKS · VIDEOS · CODE", //     line on the visitor card image
+  cardSubtitle: "Trades · Analyses · Projects", //     line on the visitor card image
   showCredit: true, //            small "made with Pelak" link; false removes it
 
   // ── Languages ──
